@@ -1,1 +1,1 @@
-Bg color information
+Bg color information documentation
