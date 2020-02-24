@@ -1,1 +1,1 @@
-Pen Color information
+Pen Color documentation
