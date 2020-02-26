@@ -6,8 +6,10 @@
 
 ### Background White:
 > button = tk.Button(master = root, text="BG White", fg="black",command=BGWhite, highlightthickness=5, bd=0.5)
+
 > button.pack(side=tk.RIGHT, padx=[10,20], pady=[5,5])
 
 ### Background Black:
 > button = tk.Button(master = root, text="BG Black", fg="black",command=BGBlack, highlightthickness=5, bd=0.5)
+
 > button.pack(side=tk.RIGHT, padx=[10,20], pady=[5,5])
