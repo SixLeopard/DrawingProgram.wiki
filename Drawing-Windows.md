@@ -9,7 +9,7 @@
 When the pen button is pressed it executes Pen4
 Pen4 binds B1 to the draw42 and disables the on screen slicks for the turtle shapes.
 
-` def pen4():
+`` def pen4():
 
      screen.onscreenclick(none2)
 
@@ -19,7 +19,7 @@ Pen4 binds B1 to the draw42 and disables the on screen slicks for the turtle sha
 
      canvasturtle.bind("<B1-Motion>", draw42)
 
-     canvasturtle.bind("<Button-1>", draw42)`
+     canvasturtle.bind("<Button-1>", draw42)``
 
 
 
